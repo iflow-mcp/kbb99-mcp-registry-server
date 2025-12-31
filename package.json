@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-retriever",
+  "name": "@iflow-mcp/kbb99-mcp-registry-server",
   "version": "0.6.2",
   "description": "MCP server for retrieving MCP Servers using MCPulse",
   "license": "MIT",
@@ -8,7 +8,7 @@
   "bugs": "https://github.com/modelcontextprotocol/servers/issues",
   "type": "module",
   "bin": {
-    "mcp-retriever": "dist/index.js"
+    "iflow-mcp-kbb99-mcp-registry-server": "dist/index.js"
   },
   "files": [
     "dist"
